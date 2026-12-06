@@ -1,5 +1,8 @@
 # ⚡ Awesome Free AI APIs & LLM Inference Endpoints (2026)
 
+> **Institutional Intelligence & Automation Toolkits:** Need 2026 AI Infrastructure CAPEX models, AI Red-Teaming security audits, or turnkey Solopreneur OS templates? Explore **[CariDuid Sovereign Intelligence](https://dhaulagani.github.io/sovereign-intelligence/)** *(Instant PayPal or Base USDC fulfillment)*.
+
+
 > **A curated, live-monitored directory of high-generosity free tier AI inference APIs, reasoning models (DeepSeek R1, Llama 3.3), embeddings, and multimodal endpoints.**
 > *Updated automatically every 24 hours with live health-checks and latency benchmarks.*
 
