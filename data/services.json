@@ -1,5 +1,14 @@
 [
   {
+    "category": "Model Aggregators & Gateways",
+    "name": "YisamaAPI",
+    "url": "https://api.yisama.asia/",
+    "referral_url": "https://api.yisama.asia/register",
+    "free_tier": "10M tokens per day shared site-wide across users until depleted (QQ signup). Separate US$1 non-expiring signup credit. Other groups are metered.",
+    "cc_required": false,
+    "check_url": "https://api.yisama.asia/"
+  },
+  {
     "category": "Ultra-Fast LPUs & Specialized Inference",
     "name": "GroqCloud",
     "url": "https://groq.com",
