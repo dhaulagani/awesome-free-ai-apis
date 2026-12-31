@@ -73,6 +73,7 @@ This repository runs an **autonomous verification engine** that actively tests e
 | :--- | :--- | :---: | :--- | :--- |
 | [Pollinations.ai](https://pollinations.ai) | 100% Free text and image generation API — No API key, no account, no credit card required | ✅ Yes | ![Online](https://img.shields.io/badge/Status-Online-3fb950?style=flat-square) `⚡ 162ms` | [**Get Free Key ↗**](https://pollinations.ai) |
 | [Puter.js AI API](https://docs.puter.com/ai) | Free browser/Node.js SDK providing programmatic access to Claude 3.5, GPT-4o & Mistral | ✅ Yes | ![Online](https://img.shields.io/badge/Status-Online-3fb950?style=flat-square) `⚡ 311ms` | [**Get Free Key ↗**](https://docs.puter.com/ai) |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, tools+reasoning supported, all models trained by Seb AI Inc; Seb AI Studio https://sebaioffical.lovable.app/webstudio, API https://sebaioffical.lovable.app/api/sebaiapi | ✅ Yes | Online | [**Get Free Key ↗**](https://sebaioffical.lovable.app) |
 
 ## Embeddings & Semantic Search
 
